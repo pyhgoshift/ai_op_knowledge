@@ -1,0 +1,12 @@
+flask
+flask-cors
+requests
+openpyxl
+python-pptx
+pdfplumber
+whoosh
+sqlite3
+pandas
+pyhwp
+tk
+python-docx

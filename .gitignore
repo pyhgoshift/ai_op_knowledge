@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & DB
+documents.db
+document_index_db.json
+analysis_progress.json
+config.json
+*_index.json
+
+# Web & Search
+whoosh_index/
+
+# Folders
+raw_documents/
+processed_documents/
+
+# Temp & Artifacts
+*.tmp
+*.log
+*.zip
+*.exe
+*.winmd
+
+# VS Code / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
